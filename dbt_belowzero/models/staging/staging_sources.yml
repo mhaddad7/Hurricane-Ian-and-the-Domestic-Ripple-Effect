@@ -1,15 +1,10 @@
 version: 2
 sources:
     
-  - name: weather_data
-    schema: belowzero
+  - name: hurricane_ian
+    schema: below_zero
     tables:
-      - name: weather_daily_raw
-      - name: weather_hourly_raw
-    
-  - name: flights_data
-    schema: public
-    tables:
-      - name: flights
+      - name: weather_hourly_ian
       - name: airports
+      - name: flights_ian
       - name: regions
