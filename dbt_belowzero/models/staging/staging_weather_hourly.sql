@@ -3,7 +3,7 @@ WITH hourly_raw AS (
             airport_code,
             station_id,
             JSON_ARRAY_ELEMENTS(extracted_data -> 'data') AS json_data
-    FROM {{source('weather_data', 'weather_hourly_raw')}}
+    FROM {{source('hurricane_ian', 'weather_hourly_ian')}}
 ),
 hourly_data AS (
     SELECT  
