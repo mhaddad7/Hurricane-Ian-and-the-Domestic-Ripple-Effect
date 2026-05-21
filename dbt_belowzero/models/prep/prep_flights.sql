@@ -1,6 +1,6 @@
-WITH flights_one_month AS (
+WITH flights_ian AS (
 SELECT * 
-FROM {{ref('staging_flights_one_month')}}
+FROM {{ref('staging_flights_ian')}}
 ),
 flights_cleaned AS(
 SELECT flight_date::DATE
@@ -24,6 +24,6 @@ SELECT flight_date::DATE
         ,(distance / 0.621371)::NUMERIC(6,2) AS distance_km -- see instruction hint
         ,cancelled
         ,diverted
-FROM flights_one_month
+FROM flights_ian
 )
 SELECT * FROM flights_cleaned
