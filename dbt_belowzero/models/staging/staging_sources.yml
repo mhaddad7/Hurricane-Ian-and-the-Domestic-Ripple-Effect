@@ -1,0 +1,10 @@
+version: 2
+sources:
+    
+  - name: hurricane_ian
+    schema: below_zero
+    tables:
+      - name: weather_hourly_ian
+      - name: airports
+      - name: flights_ian
+      - name: regions
