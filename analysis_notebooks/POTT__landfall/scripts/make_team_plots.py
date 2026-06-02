@@ -17,8 +17,11 @@ from matplotlib.colors import LinearSegmentedColormap
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, "/home/fabo/16. Project Below Zero")
-from design.mpl_style import load_tokens, apply_ci  # noqa: E402
+repo_root = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), os.pardir, os.pardir, os.pardir)
+)
+sys.path.insert(0, repo_root)
+from analysis_notebooks.design.mpl_style import load_tokens, apply_ci  # noqa: E402
 
 _TOKENS = load_tokens()
 _C = apply_ci(_TOKENS)
